@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+/venv/
+/env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Generated figures / outputs
+*.png
+!docs/*.png
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# AI-assistant artifacts (do not commit)
+CLAUDE.md
+AGENTS.md
+.claude/
+.agents/
+.factory/
+skills-lock.json
+*.skill

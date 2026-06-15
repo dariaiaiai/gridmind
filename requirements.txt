@@ -1,0 +1,9 @@
+# Runtime dependencies (see pyproject.toml for the authoritative list).
+numpy>=1.24,<2.1
+gymnasium==0.29.1
+pymodbus>=3.5,<3.7
+matplotlib>=3.7
+
+# Development / CI
+pytest>=8.0
+ruff>=0.5

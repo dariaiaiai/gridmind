@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gridmind"
+version = "0.1.0"
+description = "Reinforcement-learning supervisory controller for off-grid solar-battery-diesel microgrids (MPPT power-electronics, MODBUS-RTU edge control, emissions optimization)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Daria Bass" }]
+keywords = [
+    "renewable-energy", "microgrid", "solar", "mppt", "power-electronics",
+    "reinforcement-learning", "modbus", "control-systems",
+    "environmental-engineering", "electrical-engineering",
+]
+dependencies = [
+    "numpy>=1.24,<2.1",
+    "gymnasium==0.29.1",
+    "pymodbus>=3.5,<3.7",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[project.scripts]
+gridmind = "gridmind.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["gridmind*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B"]
+ignore = ["E741"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
